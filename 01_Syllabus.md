@@ -24,7 +24,7 @@ Wednesday | Activity                                                            
 10a - 12p | Review / Data management / Models of working / Q&A 	                    | Jeff Lubow
 12p - 1p  | Lunch Break	                                                            | -
 1p - 3p   | Lab - Patching session on data management		                    | Jeff Lubow
-3p - 4p   | TBD	                                                                    | David Wessel
+3p - 4p   | Agile Programming / Mise en place	                                    | David Wessel
 4p - 5p   | Breakout Sessions - special topics                                      | Various
 5p - 6p   | Dinner Break	                                                    | -
 6p - 9p   | TBD	                                                                    | John MacCallum
