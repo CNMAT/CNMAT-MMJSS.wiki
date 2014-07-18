@@ -45,7 +45,7 @@ Friday     | Activity                                                           
 10a - 12p  | Messages to MMJ / bPatchers / Init / Web / Loose Ends	 	     | Jeff Lubow
 12p - 1p   | Lunch Break	                                                     | -
 1p - 3p    | Open Lab                             		                     | Jeff Lubow
-3:30p - 6p | CNMAT BBQ	                                                             | Onyx
+3:30p - 6p | CNMAT BBQ	                                                             | -
 6p - 7p    | Slabs, RBFI, Workflow / Performance	                             | David Wessel
 7p - 8p    | FM and Max	                                                             | John Chowning
 8p - 9p    | The Future of Max	                                                     | David Zicarrelli
