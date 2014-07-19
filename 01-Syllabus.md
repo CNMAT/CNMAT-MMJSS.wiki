@@ -37,4 +37,4 @@ Date | Activity | Speaker
 3:30p | CNMAT BBQ | n/a
 6p | Slabs, RBFI, Workflow / Performance | Wessel
 7p | FM and Max | Chowning
-8p    | The Future of Max | Zicarrelli
+8p    | The Future of Max | Zicarelli
