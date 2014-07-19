@@ -14,7 +14,7 @@ Date | Activity | Speaker
 1p | Lab: From sinewaves to sinusoids~ | Lubow
 3p | Singing Voice, Arduino and Max, Composing Instruments | Freed
 5p | Dinner Break | n/a
-6p | What is Max? | MacCallum / Wessel
+6p | TBD | MacCallum
 **Wednesday** | |
 10a | Review / Data management / Models of working / Q&A | Lubow
 12p | Lunch Break | n/a
