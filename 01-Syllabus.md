@@ -3,7 +3,7 @@ Date | Activity | Speaker
 **Monday** | |
 10a | Intro to Max environment; Debugging, probing, Q&A | Lubow
 12p | Lunch Break; Lunch provided | n/a
-1p | Nuts and Bolts Lecture continued: Assignment1 | Lubow
+1p | Intro continued: Assignment1 | Lubow
 3p | Jitter Physics / MaxURL | Tarakajian
 5p | Dinner Break | n/a
 6p | What is Max? High level overview / History of Max | MacCallum / Wessel
