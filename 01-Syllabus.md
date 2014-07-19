@@ -1,3 +1,26 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Date | Activity | Speaker
 :---:| --- | ---
 M 10a - 12p | Intro to Max environment; Debugging, probing, Q&A | Jeff Lubow
