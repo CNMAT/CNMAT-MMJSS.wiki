@@ -1,4 +1,4 @@
-Date | Activity | Speaker
+Date      | Activity | Speaker
 :---:| --- | ---
 M 10a - 12p | Intro to Max environment; Debugging, probing, Q&A | Jeff Lubow
 M 12p - 1p | Lunch Break; Lunch provided | n/a
