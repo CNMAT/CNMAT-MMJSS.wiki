@@ -12,7 +12,7 @@ Date | Activity | Speaker
 10a | Review / Q&A / Attributes / Encapsulation / CNMAT tools | Lubow |
 12p | Lunch Break | n/a
 1p | Lab: From sinewaves to sinusoids~ | Lubow
-3p | TBD | Freed
+3p | Singing Voice, Arduino and Max, Composing Instruments | Freed
 5p | Dinner Break | n/a
 6p | What is Max? | MacCallum / Wessel
 **Wednesday** | |
