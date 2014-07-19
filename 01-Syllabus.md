@@ -11,7 +11,7 @@ M 9p - 10p | Wine and cheese social | n/a
 Tu 10a - 12p | Review / Q&A / Attributes / Encapsulation / CNMAT tools | Lubow |
 Tu 12p - 1p | Lunch Break | n/a
 Tu 1p - 3p | Lab: From sinewaves to sinusoids~ | Lubow
-Tu 3p - 5p | TBD | Adrian Freed: TBD
+Tu 3p - 5p | TBD | Freed
 Tu 5p - 6p | Dinner Break | n/a
 Tu 6p - 9p | What is Max? | MacCallum / Wessel
 --- | --- | ---
