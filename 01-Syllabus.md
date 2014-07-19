@@ -1,6 +1,6 @@
 Date | Activity | Speaker
 :---| --- | ---
-Monday | --- | ---
+**Monday** | --- | ---
 10a | Intro to Max environment; Debugging, probing, Q&A | Lubow
 12p | Lunch Break; Lunch provided | n/a
 1p | Nuts and Bolts Lecture continued: Assignment1 | Lubow
@@ -8,14 +8,14 @@ Monday | --- | ---
 5p | Dinner Break | n/a
 6p | What is Max? High level overview / History of Max | MacCallum / Wessel
 9p | Wine and cheese social | n/a
-Tuesday | --- | ---
+**Tuesday** | --- | ---
 10a | Review / Q&A / Attributes / Encapsulation / CNMAT tools | Lubow |
 12p | Lunch Break | n/a
 1p | Lab: From sinewaves to sinusoids~ | Lubow
 3p | TBD | Freed
 5p | Dinner Break | n/a
 6p | What is Max? | MacCallum / Wessel
-Wednesday | --- | ---
+**Wednesday** | --- | ---
 10a | Review / Data management / Models of working / Q&A | Lubow
 12p | Lunch Break | n/a
 1p | Lab: Patching session on data management | Lubow
@@ -23,14 +23,14 @@ Wednesday | --- | ---
 4p | Breakout Sessions: special topics | Various
 5p | Dinner Break | n/a
 6p | TBD | MacCallum
-Thursday | --- | ---
+**Thursday** | --- | ---
 10a | Review / MSP / Switching threads / Envelopes / Q&A | Lubow
 12p | Lunch Break | n/a
 1p | Lab: Sampling and Granular Synthesis | Lubow
 3p | Onyx performance systems / Beatjazz | Onyx
 5p | Dinner Break | n/a
 6p | TBD | MacCallum
-Friday | --- | ---
+**Friday** | --- | ---
 10a | Messages to MMJ / bPatchers / Init / Web / Loose Ends | Lubow
 12p | Lunch Break | n/a
 1p | Open Lab | Lubow
