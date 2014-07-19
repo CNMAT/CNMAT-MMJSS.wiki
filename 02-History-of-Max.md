@@ -1,5 +1,5 @@
 -  Patching Audio 1943 <img src="http://upload.wikimedia.org/wikipedia/commons/8/8e/Photograph_of_Women_Working_at_a_Bell_System_Telephone_Switchboard_%283660047829%29.jpg">
-- Analog Computer Video Game 1964 at Rutgers Open Day
+- Analog Computer Video (war) Game 1964 at Rutgers Open Day
 <img src="http://www.soe.rutgers.edu/sites/default/files/AA_B9_OpenHouse1962.jpg">
 
 - <a href="http://crca.ucsd.edu/~msp/Publications/dartmouth-reprint.dir/">Max at Seventeen, Miller Puckette</a>
