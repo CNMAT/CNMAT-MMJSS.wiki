@@ -9,7 +9,7 @@ Vine App API: https://api.vineapp.com/timelines/popular
 Vin grabbing code:
 ----------------------
 
-function get(url)
+`function get(url)
 {
 	var ajaxreq = new XMLHttpRequest();
 	ajaxreq.open("GET", url);
@@ -24,4 +24,5 @@ function readystatechange()
 	var url = body.data.records[0].videoUrl;
 	outlet(0, url);
 }
+`
 ---------------------------
