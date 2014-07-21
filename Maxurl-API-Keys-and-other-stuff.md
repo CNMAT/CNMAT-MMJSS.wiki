@@ -34,3 +34,5 @@ Public: roo0RqEXw3HOG1JpNb7z
 Delete: 2RR5GxMzK8haqNnrY167
 
 Private: jkkqP7l1VntE6NpgDqjB
+
+Format String: http://data.sparkfun.com/input/[publicKey]?private_key=[privateKey]&dream=[value]&feasibility=[value]&hope=[value]&status=[value]
