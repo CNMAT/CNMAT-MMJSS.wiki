@@ -14,9 +14,9 @@ Valid resolutions for HDMI:
 
 Screen capture settings:
 
- capture area - display (full)
+ - capture area - display (full)
 
 output video:
 
- format - h.264 1/2 capture size
- frame rate - 15
+ - format - h.264 1/2 capture size
+ - frame rate - 15
