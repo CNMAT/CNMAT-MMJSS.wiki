@@ -13,6 +13,7 @@ Date | Activity | Speaker
 12p | Lunch Break | n/a
 1p | Lab: From sinewaves to sinusoids~ | Lubow
 3p | TBD | TBD
+4p | TBD | TBD
 5p | Dinner Break | n/a
 6p | TBD | MacCallum
 **Wednesday** | |
