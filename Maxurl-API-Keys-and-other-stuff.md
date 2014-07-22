@@ -63,3 +63,7 @@ wBLP37XtJ2k3yaZtRnMq2x.Rb09NuV6MISBlRUmYnvm6QYWI6mOM3gqc0Ast
 hfs5thTWyHwi8w46i+e.LQaA9B
 -----------end_max5_patcher-----------
 </code></pre>
+
+# Actual vine tutorial
+
+https://www.youtube.com/watch?v=VDQfwODQc48
