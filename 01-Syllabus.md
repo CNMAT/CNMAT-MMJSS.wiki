@@ -21,7 +21,7 @@ Date | Activity | Speaker
 12p | Lunch Break | n/a
 1p | Lab: Patching session on data management | Lubow
 3p | Agile Programming / Mise en place | Wessel
-4p | Breakout Sessions: special topics | Various
+4p | Jitter Physics | Tarakajian
 5p | Dinner Break | n/a
 6p | TBD | MacCallum
 **Thursday** | |
@@ -34,7 +34,7 @@ Date | Activity | Speaker
 **Friday** | |
 10a | Messages to MMJ / bPatchers / Init / Web / Loose Ends | Lubow
 12p | Lunch Break | n/a
-1p | Open Lab | Lubow
+1p | Open Lab Upstairs - Personal Work | Lubow + TAs
 3:30p | CNMAT BBQ | n/a
 6p | Slabs, RBFI, Workflow / Performance | Wessel
 7p | FM and Max | Chowning
