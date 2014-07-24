@@ -15,7 +15,7 @@ Date | Activity | Speaker
 3p | TBD | TBD
 4p | TBD | TBD
 5p | Dinner Break | n/a
-6p | TBD | MacCallum
+6p | Granular Synthesis ala poly~, pt. 1 | MacCallum
 **Wednesday** | |
 10a | Review / Data management / Models of working / Q&A | Lubow
 12p | Lunch Break | n/a
@@ -23,7 +23,7 @@ Date | Activity | Speaker
 3p | Agile Programming / Mise en place | Wessel
 4p | Jitter Physics | Tarakajian
 5p | Dinner Break | n/a
-6p | TBD | MacCallum
+6p | Granular Synthesis pt. 2, aspect-oriented programming | MacCallum
 **Thursday** | |
 10a | Review / MSP / Switching threads / Envelopes / Q&A | Lubow
 12p | Lunch Break | n/a
