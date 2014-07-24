@@ -1,7 +1,7 @@
 place to grab new max objects:
 - http://www.maxobjects.com
 
-sam tarakajian's very super awesome video tutorials:
+sam tarakajian's very awesome video tutorials:
 - https://www.youtube.com/user/dude837
 
 model view controller information:
