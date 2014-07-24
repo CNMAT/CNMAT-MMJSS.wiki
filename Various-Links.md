@@ -11,7 +11,6 @@ open GL in jitter:
 - [jitter OpenGL tutorial - PDF](ftp://arts.ucsc.edu/pub/ems/maxtutors/Jit.tutorials/OpenGL_in_Jitter.pdf)
 - [Robert Ramirez Article - C74 insider info](http://cycling74.com/2011/10/12/max-6-sneak-peek-jitter-opengl/)
 - [Jitter forum, tag: OpenGL](http://cycling74.com/tag/opengl/)
-- [Max Jitter Tutorial - on your computer](http://cycling74.com/docs/max5/tutorials/jit-tut/jitterappendixb.html)
 - [intro to open gl, max tutorials](http://cycling74.com/docs/max5/tutorials/jit-tut/jitterchapter40.html)
 
 information on FM synthesis:
