@@ -8,7 +8,11 @@ model view controller information:
 - http://en.wikipedia.org/wiki/Model_view_controller
 
 open GL in jitter:
-- ftp://arts.ucsc.edu/pub/ems/maxtutors/Jit.tutorials/OpenGL_in_Jitter.pdf
+- [jitter OpenGL tutorial - PDF](ftp://arts.ucsc.edu/pub/ems/maxtutors/Jit.tutorials/OpenGL_in_Jitter.pdf)
+- [Robert Ramirez Article - C74 insider info](http://cycling74.com/2011/10/12/max-6-sneak-peek-jitter-opengl/)
+- [Jitter forum, tag: OpenGL](http://cycling74.com/tag/opengl/)
+- [Max Jitter Tutorial - on your computer](http://cycling74.com/docs/max5/tutorials/jit-tut/jitterappendixb.html)
+- [intro to open gl, max tutorials](http://cycling74.com/docs/max5/tutorials/jit-tut/jitterchapter40.html)
 
 information on FM synthesis:
 - http://www.sfu.ca/~truax/fmtut.html
