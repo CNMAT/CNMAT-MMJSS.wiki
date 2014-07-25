@@ -12,8 +12,8 @@ Date | Activity | Speaker
 10a | Review / Q&A / Attributes / Encapsulation / CNMAT tools | Lubow |
 12p | Lunch Break | n/a
 1p | Lab: From sinewaves to sinusoids~ | Lubow
-3p | TBD | TBD
-4p | TBD | TBD
+3p | Lab: Continuation of assignment | TBD
+4p | Installations and resonances | Matthew Goodheart
 5p | Dinner Break | n/a
 6p | Granular Synthesis ala poly~, pt. 1 | MacCallum
 **Wednesday** | |
@@ -28,9 +28,9 @@ Date | Activity | Speaker
 10a | Review / MSP / Switching threads / Envelopes / Q&A | Lubow
 12p | Lunch Break | n/a
 1p | Lab: Sampling and Granular Synthesis | Lubow
-3p | Onyx performance systems / Beatjazz | Onyx
+3p | Onyx performance systems | Onyx
 5p | Dinner Break | n/a
-6p | TBD | MacCallum
+6p | Migrator with poly~ and sigmund~ | MacCallum
 **Friday** | |
 10a | Messages to MMJ / bPatchers / Init / Web / Loose Ends | Lubow
 12p | Lunch Break | n/a
