@@ -6,7 +6,7 @@ Super-secret private key: dqqr0RXvmAIYA064gKaA
 
 Vine App API: https://api.vineapp.com/timelines/popular
 
-Vin grabbing code:
+Vine grabbing code:
 ----------------------
 ```
 function get(url)
