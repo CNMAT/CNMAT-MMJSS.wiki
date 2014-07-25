@@ -25,16 +25,16 @@ Date | Activity | Speaker
 5p | Dinner Break | n/a
 6p | Granular Synthesis pt. 2, aspect-oriented programming | MacCallum
 **Thursday** | |
-10a | Review / MSP / Switching threads / Envelopes / Q&A | Lubow
+10a | Review / MSP / Switching threads / Initialization / Q&A | Lubow
 12p | Lunch Break | n/a
 1p | Lab: Sampling and Granular Synthesis | Lubow
 3p | Onyx performance systems | Onyx
 5p | Dinner Break | n/a
-6p | Migrator with poly~ and sigmund~ | MacCallum
+6p | Granulation: migrator & poly~ / sigmund~ / gen~ | MacCallum
 **Friday** | |
-10a | Messages to MMJ / bPatchers / Init / Web / Loose Ends | Lubow
+10a | Messages to MMJ / Envelopes / Init / Web / Loose Ends | Lubow
 12p | Lunch Break | n/a
-1p | Open Lab Upstairs - Personal Work | Lubow + TAs
+1p | Open Lab Upstairs with M4L, C Externals, Personal Work | Lubow + TAs
 3:30p | CNMAT BBQ | n/a
 6p | Slabs, RBFI, Workflow / Performance | Wessel
 7p | FM and Max | Chowning
