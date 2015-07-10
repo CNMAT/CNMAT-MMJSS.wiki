@@ -1,41 +1,57 @@
 Date | Activity | Speaker
 :---| --- | ---
 **Monday** | |
-10a | Intro to Max environment; Debugging, probing, Q&A | Lubow
-12p | Lunch Break; Lunch provided | n/a
-1p | Intro continued: Assignment1 | Lubow
-3p | The MaxURL object | Tarakajian
+10a | Opening introduction | Freed
+10:30a | Personal introductions | MacCallum, Lubow, Gottfried, Rostovtsev
+11:30a | Installation of materials | n/a
+12p | Lunch Break; Lunch provided.  Remaining installation | n/a
+1p | Intro to Max environment.  Debugging / Probing / Hidden state | Lubow
+2p | Lecture: Gesture i/o | Lubow
+2:30p | Break | n/a
+3p | Introductions | Students
+3:30p | Lab: i/o | n/a
 5p | Dinner Break | n/a
-6p | What is Max? High level overview / History of Max | MacCallum / Wessel
+6p | What is Max?  High-level overview, History of Max | MacCallum
 9p | Wine and cheese social | n/a
 **Tuesday** | |
-10a | Review / Q&A / Attributes / Encapsulation / CNMAT tools | Lubow |
+10a | Review / Q&A | Lubow 
+10:30p | Attributes / Encapsulation / Customization / Presentation | Lubow
 12p | Lunch Break | n/a
-1p | Lab: From sinewaves to sinusoids~ | Lubow
-3p | Lab: Continuation of assignment | TBD
-4p | Installations and resonances | Matthew Goodheart
+1p | Lab: processing data + encapsulation | Lubow
+2:30p | Break | n/a
+3p | Applied Max: RBFI + migrator | MacCallum
+4p | Applied Max: Recent compositions | MacCallum
 5p | Dinner Break | n/a
-6p | Granular Synthesis ala poly~, pt. 1 | MacCallum
+6p | Max and the body: Lecture / Performance / Demo @Z Lab | MacCallum, Naccarato, Mach
+9p | Conclude | n/a
 **Wednesday** | |
-10a | Review / Data management / Models of working / Q&A | Lubow
+10a | Review / Q&A | Lubow
+10:30a | Data management / Models of working / File i/o / Persistent state | Lubow
 12p | Lunch Break | n/a
 1p | Lab: Patching session on data management | Lubow
-3p | Agile Programming / Mise en place | Wessel
-4p | Jitter Physics | Tarakajian
+3p | Applied Max: "o." timing and scheduling | Rostovtsev
+4p | TBA: Max for Live / composing behaviors _OR_ Jitter | Lubow
 5p | Dinner Break | n/a
-6p | Granular Synthesis pt. 2, aspect-oriented programming | MacCallum
+6p | Max and the body: Interactive session, UDP data feed @Z Lab | MacCallum, Naccarato
 **Thursday** | |
-10a | Review / MSP / Switching threads / Initialization / Q&A | Lubow
+10a | Review / Q&A | Lubow
+10:30a | MSP / Switching threads / Buffers | Lubow
 12p | Lunch Break | n/a
-1p | Lab: Sampling and Granular Synthesis | Lubow
-3p | Onyx performance systems | Onyx
+1p | Lab: MSP | Lubow
+2:30p | Break | n/a
+3p | Applied Max: Wacom tablets, odot, and transducers | Gottfried
 5p | Dinner Break | n/a
 6p | Granulation: migrator & poly~ / sigmund~ / gen~ | MacCallum
+8p | Visualizing sound, Sonifying image | Lubow
 **Friday** | |
-10a | Messages to MMJ / Envelopes / Init / Web / Loose Ends | Lubow
+10a | poly~ object | Lubow
+11a | delegation with odot | Rostovtsev
 12p | Lunch Break | n/a
-1p | Open Lab Upstairs with M4L, C Externals, Personal Work | Lubow + TAs
-3:30p | CNMAT BBQ | n/a
-6p | Slabs, RBFI, Workflow / Performance | Wessel
-7p | FM and Max | Chowning
-8p | The Future of Max | Zicarelli
+1p | Lab: Open lab, including 1-on-1 | Lubow
+2:30p | Break
+3p | Media programming with SuperCollider | Ruviaro
+4p | Compositional and improvisatory media practice | Goodheart
+5p | CNMAT BBQ | n/a
+7p | Max, CNMAT research, and speaker array | Schmeder
+8p | CNMAT and beyond | Smith
+9p | TBA | Clayton
