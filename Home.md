@@ -39,9 +39,13 @@ Win:
 Then:
 
 - Launch Max application
+
 - Go to Max -> Options -> File Preferences
+
 - Add a search path preference for the following folder (+ button), then click on 'choose':
+
     Choose this folder for Mac:  `~/Documents/Max\ 7/Packages/odot/dev`    
+
     Choose this folder for Win:  `C:\Users\<your username>\Documents\Max 7\Packages\odot\dev`
 
 - If you're having trouble, please ask one of our beloved TAs!
