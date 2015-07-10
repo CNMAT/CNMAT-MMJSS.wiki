@@ -64,4 +64,4 @@ Each day, please do the following after finding your seat and setting up:
 - Save patch
 - Close patch
 
-![bug](http://upload.wikimedia.org/wikipedia/commons/8/8a/H96566k.jpg)
+![touch code](http://t1.gstatic.com/images?q=tbn:ANd9GcQhncIUXDWl4Ic5IbrgyVnBxulNuRfDnOyvUH4_Cuvz3Vh5plxE)
