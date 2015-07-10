@@ -2,7 +2,7 @@ Date | Activity | Speaker
 :---| --- | ---
 **Monday** | |
 10a | Opening introduction | Freed
-10:30a | Personal introductions | MacCallum, Lubow, Gottfried, Rostovtsev
+10:30a | Lecturer introductions | MacCallum, Lubow, Gottfried, Rostovtsev
 11:30a | Installation of materials | n/a
 12p | Lunch Break; Lunch provided.  Remaining installation | n/a
 1p | Intro to Max environment.  Debugging / Probing / Hidden state | Lubow
