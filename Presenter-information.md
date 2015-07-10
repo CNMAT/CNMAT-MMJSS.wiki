@@ -4,7 +4,7 @@ Valid resolutions for mini display port:
 
 Valid resolutions for HDMI: 
 
-TBD
+// TBD
 
 ------------------------------------------------
 
