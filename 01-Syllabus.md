@@ -23,7 +23,6 @@ Date | Activity | Speaker
 4p | Applied Max: Recent compositions | MacCallum
 5p | Dinner Break | n/a
 6p | Max and the body: Lecture / Performance / Demo @Z Lab | MacCallum, Naccarato, Mach
-9p | Conclude | n/a
 **Wednesday** | |
 10a | Review / Q&A | Lubow
 10:30a | Data management / Models of working / File i/o / Persistent state | Lubow
