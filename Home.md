@@ -4,12 +4,13 @@ CNMAT-MMJSS-2015
 ![touch code](http://t1.gstatic.com/images?q=tbn:ANd9GcQhncIUXDWl4Ic5IbrgyVnBxulNuRfDnOyvUH4_Cuvz3Vh5plxE)
 
 Welcome to the 2015 edition of CNMAT's Max/MSP/Jitter Summer School.
-- For this class, we need to install some files and folders, which operate as an extension to the Max application.
-
 ================
 
 Introduction:
 — https://docs.cycling74.com/max7/
+
+
+- For this class, we need to install some files and folders, which operate as an extension to the Max application.
 
 ================
 
