@@ -10,7 +10,7 @@ Introduction:
 — https://docs.cycling74.com/max7/
 
 
-- For this class, we need to install some files and folders, which operate as an extension to the Max application.
+**For this class, we need to install some files and folders, which operate as an extension to the Max application.**
 
 ================
 
