@@ -67,3 +67,6 @@ Each day, please do the following after finding your seat and setting up:
 - Choose your Esplora port
 - Save patch
 - Close patch
+
+---
+[touch your code](http://t1.gstatic.com/images?q=tbn:ANd9GcTjOiSBJi294xe0PDYihmHrCs8HZ6KmXNLq4iCUhdtttytdX2UZ)
