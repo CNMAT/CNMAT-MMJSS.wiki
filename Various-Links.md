@@ -1,3 +1,6 @@
+David Wessel
+- https://cycling74.com/2005/09/13/an-interview-with-david-wessel/
+
 Google group for MMJSS participants!  Stay in touch with CNMAT.
 
 https://groups.google.com/forum/#!members/cnmat_mmjss
