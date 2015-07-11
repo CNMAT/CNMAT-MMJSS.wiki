@@ -1,3 +1,7 @@
+google group for MMJSS!
+
+https://groups.google.com/forum/#!members/cnmat_mmjss
+
 threads in Max:
 
 - [discussion of event priority vs. scheduler queue - Joshua Kit Clayton](http://cycling74.com/2004/09/09/event-priority-in-max-scheduler-vs-queue/)
