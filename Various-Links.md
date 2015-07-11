@@ -9,6 +9,10 @@ Threads in Max:
 
 - [discussion of event priority vs. scheduler queue - Joshua Kit Clayton](http://cycling74.com/2004/09/09/event-priority-in-max-scheduler-vs-queue/)
 
+Peter Elsea's tutorials:
+
+- http://peterelsea.com/maxtutorials.html
+
 Place to grab new max objects:
 - http://www.maxobjects.com
 
