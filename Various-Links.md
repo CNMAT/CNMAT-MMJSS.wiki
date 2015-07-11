@@ -3,7 +3,7 @@ David Wessel
 
 Google group for MMJSS participants!  Stay in touch with CNMAT.
 
-https://groups.google.com/forum/#!members/cnmat_mmjss
+- https://groups.google.com/forum/#!members/cnmat_mmjss
 
 Threads in Max:
 
