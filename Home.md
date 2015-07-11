@@ -8,6 +8,7 @@ Welcome to the 2015 edition of CNMAT's Max/MSP/Jitter Summer School.
 
 Introduction:
 — https://docs.cycling74.com/max7/
+
 Peter Elsea's tutorials:
 - http://peterelsea.com/maxtutorials.html
 
