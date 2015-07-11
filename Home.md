@@ -7,6 +7,7 @@ CNMAT-MMJSS-2015
 Welcome to the 2015 edition of CNMAT's Max/MSP/Jitter Summer School.
 
 Introduction — https://docs.cycling74.com/max7/
+[Max/MSP/Jitter download v7.0.4](https://cycling74.com/thanks-for-downloading-max?filepivot_alias=Max704_150625.dmg)
 
 ---
 **For this class, we need to install some files and folders, which operate as an extension to the Max application.**
