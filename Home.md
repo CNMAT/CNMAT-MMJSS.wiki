@@ -6,9 +6,9 @@ CNMAT-MMJSS-2015
 ---
 Welcome to the 2015 edition of CNMAT's Max/MSP/Jitter Summer School.
 
-Introduction: — https://docs.cycling74.com/max7/
+Introduction — https://docs.cycling74.com/max7/
 
-Peter Elsea's tutorials: - http://peterelsea.com/maxtutorials.html
+Peter Elsea's tutorials – http://peterelsea.com/maxtutorials.html
 
 ---
 **For this class, we need to install some files and folders, which operate as an extension to the Max application.**
