@@ -23,9 +23,9 @@ Download these zipped archives of the current materials:
 
 [CNMAT MMJ Depot](https://github.com/CNMAT/CNMAT-MMJ-Depot/archive/master.zip)
 
-[CNMAT odot Library Mac]() / [CNMAT odot Library Win]()
+[CNMAT odot Library Mac](https://github.com/CNMAT/CNMAT-odot/releases/download/v1.0.9rc9-mmjss2015/odot-Max-MacOSX-v1.0.9rc-mmjss2015-0-gf872be7-master.tgz) / [CNMAT odot Library Win](https://github.com/CNMAT/CNMAT-odot/releases/download/v1.0.9rc9-mmjss2015/odot-Max-Win32-v1.0.9rc-mmjss2015-0-gf872be7-master.zip)
 
-[CNMAT Externals Mac]() / [CNMAT Externals Win]()
+[CNMAT Externals Mac](https://github.com/CNMAT/CNMAT-odot/releases/download/v1.0.9rc9-mmjss2015/CNMAT_Externals-Max-OSX-1.0.1-mmjss2015-2-gc4800c0-master.zip) / [CNMAT Externals Win](https://github.com/CNMAT/CNMAT-odot/releases/download/v1.0.9rc9-mmjss2015/CNMAT_Externals-Max-Win32-1.0.1-mmjss2015-2-gc4800c0-master.zip)
 
 Double-click to unzip, and place the resultant folders in the following location, depending on your OS:
 
@@ -50,6 +50,10 @@ Then:
     Choose this folder for Win:  `C:\Users\<your username>\Documents\Max 7\Packages\odot\dev`
 
 - If you're having trouble, please ask one of our beloved TAs!
+
+**Mac users:**
+
+Please let your TA know if you have Unity3D game engine software installed. Unity comes with a tool that likes to alter file associations. We will be able to solve this issue without much trouble.
 
 **Windows users:**
 
