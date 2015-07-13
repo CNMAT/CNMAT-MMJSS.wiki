@@ -17,7 +17,7 @@ Introduction — https://docs.cycling74.com/max7/
 
 ================
 
-**Installation:**
+**Installation part 1:**
 
 Download these zipped archives of the current materials:
 
