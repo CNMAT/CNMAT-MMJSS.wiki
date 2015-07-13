@@ -54,6 +54,7 @@ Installation part 2:
     Choose this folder for Mac:  `~/Documents/Max\ 7/Packages/odot/dev`    
 
     Choose this folder for Win Max 7:  `C:\Users\<your username>\Documents\Max 7\Packages\odot\dev`
+
     Choose this folder in Win Max 6:  `C:\Users\<your username>\Documents\Max\Packages\odot\dev`
 
 - If you're having trouble, please ask one of our beloved TAs!
