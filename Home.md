@@ -9,6 +9,7 @@ Welcome to the 2015 edition of CNMAT's Max/MSP/Jitter Summer School.
 Introduction — https://docs.cycling74.com/max7/
 
 [Max/MSP/Jitter download v7.0.4](https://cycling74.com/downloads)
+
 **Note:  Windows users should install the 32-bit version of Max**
 
 ---
