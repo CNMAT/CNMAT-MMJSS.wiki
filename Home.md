@@ -10,7 +10,7 @@ Introduction — https://docs.cycling74.com/max7/
 
 [Max/MSP/Jitter download v7.0.4](https://cycling74.com/downloads)
 
-*Note:  Windows users should install **both** the 32-bit version of Max 6 and 32-bit version of Max 7
+*Note:  Windows users should install _both_ the 32-bit version of Max 6 and 32-bit version of Max 7
 
 ---
 **For this class, we need to install some files and folders, which operate as an extension to the Max application.**
