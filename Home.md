@@ -36,6 +36,7 @@ Mac:
 
 Win (please copy all packages to both folder locations):
     `C:\Users\<your username>\Documents\Max 7\Packages`
+
     `C:\Users\<your username>\Documents\Max\Packages`
 
 ================
