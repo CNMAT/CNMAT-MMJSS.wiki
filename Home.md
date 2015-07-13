@@ -43,7 +43,7 @@ Win (please copy all packages to both folder locations):
 
 ================
 
-Installation part 2:
+**Installation part 2:**
 
 - Launch Max application
 
