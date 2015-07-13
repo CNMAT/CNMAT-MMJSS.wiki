@@ -90,5 +90,7 @@ The Max application will not always respond well to hot plugging (unplugging and
 - With Max quit, plug your Esplora device into a USB port
 - Launch Max 6, and open the Max 6 server patch: `Extras -> MMJSS-extras -> o.m6_server`.
 - Find my-esplora in `C:\Users\Documents\Max 7\Packages\MMJSS-master\extras\my-esplora.maxpat`, and overwrite that file with [this one](https://github.com/CNMAT/CNMAT-MMJSS/releases/download/1.0.3a/my-esplora-win.zip).
+
 ---
+
 ![touch your code](http://t1.gstatic.com/images?q=tbn:ANd9GcTjOiSBJi294xe0PDYihmHrCs8HZ6KmXNLq4iCUhdtttytdX2UZ)
