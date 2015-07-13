@@ -32,9 +32,11 @@ Download these zipped archives of the current materials:
 Double-click to unzip, and place the resultant folders in the following location(s), depending on your OS:
 
 Mac:
+
     `~/Documents/Max\ 7/Packages/`
 
 Win (please copy all packages to both folder locations):
+
     `C:\Users\<your username>\Documents\Max 7\Packages`
 
     `C:\Users\<your username>\Documents\Max\Packages`
