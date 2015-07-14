@@ -6,3 +6,19 @@ Editing boxes:
 
 `Preferences -> Edit Box Text on Click`
 `Preferences -> Typing Edits Selected Box`
+
+Leading zeros:
+
+<pre><code>
+----------begin_max5_patcher----------
+372.3ocqSssaCBCC8Y3q.Yo8FqJvJC08qLMUE.u1TAInjPGUU8eefCzKqqaz
+o8RP91wGerYuuGjoZQCD7RvqAdd6887HW8N7Fr8fJdadI2PoAxlpLTCgtPpF
+aIZs6pQGF.DF.Yb4JH3sgT5JPH6RhJOZvYM2luVHWsTi4VWoQKRlwBCRo2DV
++ab7L1QbL1ckTW.3Dxt9SPGO3UTPIox17XJbrcZdEZQ8RTxybvv5Ccv2u+Ib
+hCeEZL7U3HrVrkHOXTU3xgfL1sEmuWTh+AQgQxwf1DwVb2xRz0xRB7GFcI9Q
+WsWO40Zgz9dv4JvCyhKtWM32OLhdx8I4eQChNWCHffRg7q+JPro2+kBiQ0ny
+GGHGZgAmnSAZrBI2JTxyxIoKmni4rVTTfTX1XUBS+oYwsuMmJaRm.atjwSmM
+NohWWuE0lAHIhzcsrQo6MSCISgzYRHBZbqXL+4jGttaQa61xMZ2tq844fqTU
+ApkMBZ04224C9eB1cUws
+-----------end_max5_patcher-----------
+</code></pre>
