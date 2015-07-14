@@ -22,3 +22,9 @@ NohWWuE0lAHIhzcsrQo6MSCISgzYRHBZbqXL+4jGttaQa61xMZ2tq844fqTU
 ApkMBZ04224C9eB1cUws
 -----------end_max5_patcher-----------
 </code></pre>
+
+Making a default template:
+
+- new patch
+- make some adjustments to font, patcher color, etc.
+- `File -> Create Template -> <check box that says save as default> -> <give it a name> -> Save`
