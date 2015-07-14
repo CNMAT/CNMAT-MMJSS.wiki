@@ -17,10 +17,10 @@ Date | Activity | Speaker
 10a | Review / Q&A | Lubow 
 10:30p | Encapsulation / Abstraction | Lubow
 12p | Lunch Break | n/a
-1p | Lab: processing data + encapsulation | Lubow
+1p | Expansion on morning topics | Lubow
 2:30p | Break | n/a
-3p | Applied Max: RBFI + migrator | MacCallum
-4p | Applied Max: Recent compositions | MacCallum
+3p | Lab: processing data + encapsulation, oscillations | Lubow
+4p | More on timing / scheduling | MacCallum
 5p | Dinner Break | n/a
 6p | Max and the body: Lecture / Performance / Demo @Z Lab | MacCallum, Naccarato, Mach
 **Wednesday** | |
