@@ -7,6 +7,7 @@ Disabling auto-complete:
 Editing boxes:
 
 `Preferences -> Edit Box Text on Click`
+
 `Preferences -> Typing Edits Selected Box`
 
 ---
