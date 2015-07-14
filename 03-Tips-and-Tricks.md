@@ -7,7 +7,7 @@ Editing boxes:
 `Preferences -> Edit Box Text on Click`
 `Preferences -> Typing Edits Selected Box`
 
-Leading zeros:
+sprintf - Leading zeros:
 
 <pre><code>
 ----------begin_max5_patcher----------
