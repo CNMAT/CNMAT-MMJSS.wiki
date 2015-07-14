@@ -28,8 +28,8 @@ Date | Activity | Speaker
 10:30a | Data management / Models of working / File i/o / Persistent state | Lubow
 12p | Lunch Break | n/a
 1p | Lab: Patching session on data management | Lubow
-3p | Applied Max: "o." timing and scheduling | Rostovtsev
-4p | TBA: Max for Live / composing behaviors _OR_ Jitter | Lubow
+3p | Jitter | Lubow
+4:30p | Max for Live | Lubow
 5p | Dinner Break | n/a
 6p | Max and the body: Interactive session, UDP data feed @Z Lab | MacCallum, Naccarato
 **Thursday** | |
