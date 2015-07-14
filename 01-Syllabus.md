@@ -15,7 +15,7 @@ Date | Activity | Speaker
 9p | Wine and cheese social | n/a
 **Tuesday** | |
 10a | Review / Q&A | Lubow 
-10:30p | Attributes / Encapsulation / Customization / Presentation | Lubow
+10:30p | Encapsulation / Abstraction | Lubow
 12p | Lunch Break | n/a
 1p | Lab: processing data + encapsulation | Lubow
 2:30p | Break | n/a
