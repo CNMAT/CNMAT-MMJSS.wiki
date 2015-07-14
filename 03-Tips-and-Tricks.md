@@ -2,10 +2,14 @@ Disabling auto-complete:
 
 `Preferences -> Space Bar Accepts Autocompletion`
 
+---
+
 Editing boxes:
 
 `Preferences -> Edit Box Text on Click`
 `Preferences -> Typing Edits Selected Box`
+
+---
 
 sprintf - Leading zeros:
 
@@ -22,6 +26,8 @@ NohWWuE0lAHIhzcsrQo6MSCISgzYRHBZbqXL+4jGttaQa61xMZ2tq844fqTU
 ApkMBZ04224C9eB1cUws
 -----------end_max5_patcher-----------
 </code></pre>
+
+---
 
 Making a default template:
 
