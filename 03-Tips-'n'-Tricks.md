@@ -4,8 +4,6 @@ Global transport:
 
 Activate global transport, and all objects with time value syntax obey the timing of the transport.
 
-Time value syntax tutorial:  
-
 Reference Guides:  time value syntax
 Reference Guides:  specifying time values
 Reference Guides:  objects that support time values
