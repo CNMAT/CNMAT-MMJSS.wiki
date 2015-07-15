@@ -7,6 +7,10 @@ Google group for MMJSS participants!  Stay in touch with CNMAT.
 Threads in Max
 - [discussion of event priority vs. scheduler queue - Joshua Kit Clayton](http://cycling74.com/2004/09/09/event-priority-in-max-scheduler-vs-queue/)
 
+Anonymous functions:
+
+- https://en.wikipedia.org/wiki/Anonymous_function
+
 Peter Elsea's tutorials
 - http://peterelsea.com/maxtutorials.html
 
