@@ -5,6 +5,7 @@ Global transport:
 Activate global transport, and all objects with time value syntax obey the timing of the transport.
 
 Max Guides:
+
 [time value syntax](https://docs.cycling74.com/max7/vignettes/maxtime_syntax)
 
 [specifying time values](https://docs.cycling74.com/max7/vignettes/maxtime)
