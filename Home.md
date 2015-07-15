@@ -63,7 +63,7 @@ Win (please copy all packages to both folder locations):
 
 **Mac users:**
 
-Please let your TA know if you have Unity3D game engine software installed. Unity comes with a tool that likes to alter file associations. We will be able to solve this issue without much trouble.
+Please let your TA know if you have Unity3D game engine software installed. Unity comes with a tool that likes to alter file associations. [Try this out](http://abstrakt.vade.info/?p=62).
 
 **Esplora Guidelines Mac**
 
