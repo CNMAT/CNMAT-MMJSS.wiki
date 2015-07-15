@@ -4,11 +4,12 @@ Global transport:
 
 Activate global transport, and all objects with time value syntax obey the timing of the transport.
 
-[Max Guides -> time value syntax](https://docs.cycling74.com/max7/vignettes/maxtime_syntax)
+Max Guides:
+[time value syntax](https://docs.cycling74.com/max7/vignettes/maxtime_syntax)
 
-[Max Guides -> specifying time values](https://docs.cycling74.com/max7/vignettes/maxtime)
+[specifying time values](https://docs.cycling74.com/max7/vignettes/maxtime)
 
-[Max Guides -> objects that support time values](https://docs.cycling74.com/max7/vignettes/maxtime_objects)
+[objects that support time values](https://docs.cycling74.com/max7/vignettes/maxtime_objects)
 
 ---
 
