@@ -31,7 +31,7 @@ Date | Activity | Speaker
 3p | Introduction to Jitter | Lubow
 4:30p | Max for Live | Lubow
 5p | Dinner Break | n/a
-6p | Max and the body: Interactive session, UDP data feed @Z Lab | MacCallum, Naccarato
+6p | Max and the body: Interactive session, UDP data feed | MacCallum, Naccarato
 **Thursday** | |
 10a | Review / Q&A | Lubow
 10:30a | MSP / Switching threads / Buffers | Lubow
