@@ -27,16 +27,16 @@ Date | Activity | Speaker
 10a | Review / Q&A | Lubow
 10:30a | Data management / Models of working / File i/o / Persistent state | Lubow
 12p | Lunch Break | n/a
-1p | Lab: Patching session on data management | Lubow
+1p | Lab: Plucking, sinusoids~, and Photo-resistors | Lubow
 3p | Introduction to Jitter | Lubow
-4:30p | Max for Live | Lubow
+~~4:30p | Max for Live | Lubow~~
 5p | Dinner Break | n/a
 6p | Max and the body: Interactive session, UDP data feed | MacCallum, Naccarato
 **Thursday** | |
 10a | Review / Q&A | Lubow
 10:30a | MSP / Switching threads / Buffers | Lubow
 12p | Lunch Break | n/a
-1p | Lab: MSP | Lubow
+1p | Lab: Patching session on data management + MSP | Lubow
 2:30p | Break | n/a
 3p | Applied Max: Wacom tablets, odot, and transducers | Gottfried
 5p | Dinner Break | n/a
