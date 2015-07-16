@@ -22,7 +22,7 @@ Date | Activity | Speaker
 3p | Lab: processing data + encapsulation, oscillations | Lubow
 4p | More on timing / scheduling | MacCallum
 5p | Dinner Break | n/a
-6p | Max and the body: Lecture / Performance / Demo @Z Lab | MacCallum, Naccarato, Mach
+6p | Max and the body: Lecture / Performance / Demo | MacCallum, Naccarato, Mach
 **Wednesday** | |
 10a | Review / Q&A | Lubow
 10:30a | Data management / Models of working / File i/o / Persistent state | Lubow
