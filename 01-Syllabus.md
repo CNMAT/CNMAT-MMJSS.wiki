@@ -29,7 +29,6 @@ Date | Activity | Speaker
 12p | Lunch Break | n/a
 1p | Lab: Plucking, sinusoids~, and Photo-resistors | Lubow
 3p | Introduction to Jitter | Lubow
-~~4:30p | Max for Live | Lubow~~
 5p | Dinner Break | n/a
 6p | Max and the body: Interactive session, UDP data feed | MacCallum, Naccarato
 **Thursday** | |
@@ -43,8 +42,8 @@ Date | Activity | Speaker
 6p | Granulation: migrator & poly~ / sigmund~ / gen~ | MacCallum
 8p | Visualizing sound, Sonifying image | Lubow
 **Friday** | |
-10a | poly~ object | Lubow
-11a | delegation with odot | Rostovtsev
+10a | Max for Live | Lubow
+11a | gen~ | MacCallum
 12p | Lunch Break | n/a
 1p | Lab: Open lab, including 1-on-1 | Lubow
 2:30p | Break
