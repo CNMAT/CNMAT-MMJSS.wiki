@@ -1,4 +1,4 @@
 you can find the materials for some of the things I'm planning to cover here:
 * granufm~ and granubuf~ objects: <a target="_blank" href="https://github.com/ramagottfried/tilde/releases/tag/0.0b">tilde library</a>
-* mouseharp example: <a target="_blank" href="https://github.com/CNMAT/CNMAT-MMJSS/releases/tag/mouseharp"mouseharp download</a>
+* mouseharp example: <a target="_blank" href="https://github.com/CNMAT/CNMAT-MMJSS/releases/tag/mouseharp">mouseharp download</a>
 * svg-odot objects: <a target="_blank" href="https://github.com/ramagottfried/odot-svg/releases/tag/0.0b">odot-svg repository</a>
