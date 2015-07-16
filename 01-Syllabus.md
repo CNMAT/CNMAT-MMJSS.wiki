@@ -25,7 +25,7 @@ Date | Activity | Speaker
 6p | Max and the body: Lecture / Performance / Demo | MacCallum, Naccarato, Mach
 **Wednesday** | |
 10a | Review / Q&A | Lubow
-10:30a | Data management / Models of working / File i/o / Persistent state | Lubow
+10:30a | Data management and aggregation / File i/o / Persistent state | Lubow
 12p | Lunch Break | n/a
 1p | Lab: Plucking, sinusoids~, and Photo-resistors | Lubow
 3p | Introduction to Jitter | Lubow
