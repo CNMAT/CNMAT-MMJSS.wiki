@@ -43,7 +43,6 @@ Date | Activity | Speaker
 8p | Visualizing sound, Sonifying image | Lubow
 **Friday** | |
 10a | Max for Live | Lubow
-11a | gen~ | MacCallum
 12p | Lunch Break | n/a
 1p | Lab: Open lab, including 1-on-1 | Lubow
 2:30p | Break
