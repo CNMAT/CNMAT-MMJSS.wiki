@@ -40,7 +40,6 @@ Date | Activity | Speaker
 3p | Applied Max: Wacom tablets, odot, and transducers | Gottfried
 5p | Dinner Break | n/a
 6p | Granulation: migrator & poly~ / sigmund~ / gen~ | MacCallum
-8p | Visualizing sound, Sonifying image | Lubow
 **Friday** | |
 10a | Max for Live | Lubow
 12p | Lunch Break | n/a
