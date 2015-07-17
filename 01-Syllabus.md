@@ -43,7 +43,7 @@ Date | Activity | Speaker
 **Friday** | |
 10a | Max for Live | Lubow
 12p | Lunch Break | n/a
-1p | Lab: Open lab, including 1-on-1 | Lubow
+1p | Lab: Sampling and Envelopes | Lubow
 2:30p | Break
 3p | Media programming with SuperCollider | Ruviaro
 4p | Compositional and improvisatory media practice | Goodheart
