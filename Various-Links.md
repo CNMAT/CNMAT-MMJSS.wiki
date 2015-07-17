@@ -23,6 +23,11 @@ Sam Tarakajian's very awesome video tutorials
 Model view controller information
 - http://en.wikipedia.org/wiki/Model_view_controller
 
+Using DMX in Max:
+
+- http://www.nullmedium.de/dev/dmxusbpro/
+- http://www.enttec.com/index.php?main_menu=Products&pn=70304
+
 Open GL in jitter
 - [jitter OpenGL tutorial - PDF](ftp://arts.ucsc.edu/pub/ems/maxtutors/Jit.tutorials/OpenGL_in_Jitter.pdf)
 - [Robert Ramirez Article - C74 insider info](http://cycling74.com/2011/10/12/max-6-sneak-peek-jitter-opengl/)
